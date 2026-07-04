@@ -1,0 +1,78 @@
+[
+  {
+    "method": "GET",
+    "path": "/health",
+    "status_code": 200,
+    "response": {
+      "status": "ok"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/display",
+    "status_code": 200,
+    "response": {
+      "display": null,
+      "connected": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/x11",
+    "status_code": 200,
+    "response": {
+      "socket": false,
+      "permissions": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/backend",
+    "status_code": 200,
+    "response": {
+      "backend": "grim"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/ocr",
+    "status_code": 200,
+    "response": {
+      "tesseract": true,
+      "languages": [
+        "eng",
+        "osd"
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/debug",
+    "status_code": 200,
+    "response": {
+      "display": null,
+      "wayland_display": "wayland-0",
+      "x11": false,
+      "backend": "grim",
+      "ocr": true,
+      "version": "0.1.0"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/metrics",
+    "status_code": 200,
+    "response": {
+      "screenshots": 0,
+      "ocr_requests": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/pick-ss",
+    "status_code": 500,
+    "response": "Internal Server Error"
+  }
+]

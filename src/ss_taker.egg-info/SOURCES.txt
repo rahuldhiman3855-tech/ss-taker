@@ -1,0 +1,17 @@
+pyproject.toml
+src/ss_taker/__init__.py
+src/ss_taker/app.py
+src/ss_taker/cache.py
+src/ss_taker/cli.py
+src/ss_taker/main.py
+src/ss_taker/ocr.py
+src/ss_taker/preprocess.py
+src/ss_taker.egg-info/PKG-INFO
+src/ss_taker.egg-info/SOURCES.txt
+src/ss_taker.egg-info/dependency_links.txt
+src/ss_taker.egg-info/entry_points.txt
+src/ss_taker.egg-info/requires.txt
+src/ss_taker.egg-info/top_level.txt
+tests/test_cache.py
+tests/test_cleanup.py
+tests/test_preprocess.py
